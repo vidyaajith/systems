@@ -306,7 +306,7 @@
     <!-- copy the whole <article class="case"> block to add another example -->
     <div class="slider rv">
       <div class="slider-bar">
-        <div class="slider-tabs" role="tablist"><button class="slider-tab on" type="button" role="tab" aria-selected="true">Weekly brief</button><button class="slider-tab" type="button" role="tab" aria-selected="false">Ask anything</button><button class="slider-tab" type="button" role="tab" aria-selected="false">Find the answer</button><button class="slider-tab" type="button" role="tab" aria-selected="false">Create tasks</button><button class="slider-tab" type="button" role="tab" aria-selected="false">Agent setup</button></div>
+        <div class="slider-tabs" role="tablist"><button class="slider-tab on" type="button" role="tab" aria-selected="true">Weekly brief</button><button class="slider-tab" type="button" role="tab" aria-selected="false">Ask anything</button><button class="slider-tab" type="button" role="tab" aria-selected="false">Find the answer</button><button class="slider-tab" type="button" role="tab" aria-selected="false">Create tasks</button><button class="slider-tab" type="button" role="tab" aria-selected="false">Agent setup</button><button class="slider-tab" type="button" role="tab" aria-selected="false">Explain it</button><button class="slider-tab" type="button" role="tab" aria-selected="false">What went wrong</button></div>
       </div>
       <div class="track-wrap">
         <button class="slider-btn side prev" type="button" aria-label="Previous example"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
@@ -334,22 +334,11 @@
         <div><div class="k">Example 02</div><h3 class="voice">“I just want a straight answer, <em>without digging through five tools.</em>”</h3><p class="what">Ask the agent any question. It checks ClickUp and Slack and explains what’s actually going on.</p></div>
         <div class="client">Immigration law firm</div>
       </div>
-      <div class="chat scrollframe" tabindex="0">
-        <div class="q">Why is <span class="redact" aria-label="name hidden">Xxxxx Xxxx</span>'s case not sent to union/peer group?</div>
-        <div class="reply">
-          <div class="who"><span class="av"></span>Chief of Staff agent<span class="used">Used ClickUp: Filter Tasks &rsaquo;</span></div>
-          <div class="a">
-          <p class="lead">It's stuck on payment logistics to the union, not on anything with the client.</p>
-          <p>Timeline from ClickUp + Slack:</p>
-          <ul>
-            <li>Client already paid the firm for the union/peer consultation, invoice sent. Both done.</li>
-            <li>But <b>"Send the case to Union/Peer Consultations"</b> has been sitting in <b>"under review"</b> for weeks, never moved to complete.</li>
-            <li><b>"Pay Union/Peer group and notify Case Manager"</b> (<span class="redact" aria-label="name hidden">Xxxxxxx</span>'s task, actually paying the union) is still marked <b>"to do"</b>, untouched.</li>
-          </ul>
-          <p>Why: the union requires payment by check, not card. That kicked off a mini saga. <span class="redact" aria-label="name hidden">Xxxxxx</span> asked <span class="redact" aria-label="name hidden">Xxxxxxx</span> how to handle it, <span class="redact" aria-label="name hidden">Xxxxxxx</span> asked <span class="redact" aria-label="name hidden">Xxxx</span> if they could still use the old Checkflo account, <span class="redact" aria-label="name hidden">Xxxx</span> needed to personally authorise the payment via an email prompt, <span class="redact" aria-label="name hidden">Xxxxxxx</span> flagged it as "awaiting approval", and <span class="redact" aria-label="name hidden">Xxxx</span> approved it.</p>
-          </div>
+      <div class="shots">
+        <div class="scrollframe" tabindex="0">
+          <a class="zoom" href="images/cos-ask-anything.jpg" target="_blank" rel="noopener" aria-label="Open full size: Chat: the agent explains why a case was not sent for union/peer consultation, with a timeline from ClickUp and Slack"><img class="shot" src="images/cos-ask-anything.jpg" alt="Chat: the agent explains why a case was not sent for union/peer consultation, with a timeline from ClickUp and Slack" width="1600" height="747" loading="lazy"></a>
         </div>
-        <div class="brief-note">Names and identifying details hidden</div>
+        <div class="brief-note">Client and team names hidden</div>
       </div>
       <div class="steps">
         <div class="step"><span class="n">i.</span><b>The problem</b><p>Answers were spread across ClickUp and Slack, so a simple status question meant digging through threads or asking around.</p></div>
@@ -362,26 +351,11 @@
         <div><div class="k">Example 03</div><h3 class="voice">“I know we wrote this down somewhere. <em>Where is it?</em>”</h3><p class="what">The agent searches shared drives and SOPs, then answers with the source and a next step.</p></div>
         <div class="client">Immigration law firm</div>
       </div>
-      <div class="chat scrollframe" tabindex="0">
-        <div class="q">Can you check the SOPs in the shared drive and see if there is an existing SOP for RFEs?</div>
-        <div class="reply">
-          <div class="who"><span class="av"></span>Chief of Staff agent<span class="used">Used 2 tools &rsaquo;</span></div>
-          <div class="a">
-          <p class="lead">Yes, there is one, and it's fairly comprehensive. I should have checked Drive first, sorry about that.</p>
-          <p><b class="doclink">"SOP: Request for Evidence (RFE) / Notice of Intent to Deny (NOID) Handling &amp; Pricing Calculation"</b></p>
-          <p>It covers:</p>
-          <ul>
-            <li>Purpose and scope: RFE, NOID and equivalent notices; applies to O-1, O-2 and EB petitions</li>
-            <li>Roles: admin staff (intake, date-stamping, deadline tracking), case manager plus attorney approval (substantive review, response strategy), finance and billing (pricing, invoicing)</li>
-            <li>Procedure: receipt and intake &rarr; initial review and triage (standard vs. complex RFE vs. NOID) &rarr; response strategy</li>
-            <li>A library of example RFE responses on file (<span class="redact" aria-label="name hidden">Xx Xxxxxx</span>, <span class="redact" aria-label="name hidden">Xxxxx Xxxxx</span>, <span class="redact" aria-label="name hidden">Xxxx Xxxxxx</span>, <span class="redact" aria-label="name hidden">Xxxxxxx Xxxxxxx</span>)</li>
-            <li><b>Pricing framework:</b> priced per page of the USCIS-issued notice (not counting exhibits or attorney drafts), with page count verified by admin and the case handler before billing, plus discount and adjustment rules</li>
-          </ul>
-          <p>So the gap isn't "no SOP". It's that this one exists but clearly isn't being followed consistently, since <span class="redact" aria-label="name hidden">Xxx Xxxxx</span>'s and <span class="redact" aria-label="name hidden">Xxxx Xxxx</span>'s RFEs both had confusion and delays recently. The doc itself looks solid.</p>
-          <p>Given that, I'd scrap the draft I gave you and instead suggest: don't write a new SOP, audit whether the existing one is actually being used (deadline logged in ClickUp per step 5.1? page-count-based invoice issued per 5.5?). Want me to check either case against these specific steps to see where it broke down?</p>
-          </div>
+      <div class="shots">
+        <div class="scrollframe" tabindex="0">
+          <a class="zoom" href="images/cos-find-answer.jpg" target="_blank" rel="noopener" aria-label="Open full size: Chat: the agent finds the existing RFE SOP in the shared drive and suggests auditing it instead of writing a new one"><img class="shot" src="images/cos-find-answer.jpg" alt="Chat: the agent finds the existing RFE SOP in the shared drive and suggests auditing it instead of writing a new one" width="1600" height="1156" loading="lazy"></a>
         </div>
-        <div class="brief-note">Names and identifying details hidden</div>
+        <div class="brief-note">Client and team names hidden</div>
       </div>
       <div class="steps">
         <div class="step"><span class="n">i.</span><b>The problem</b><p>Answers were buried in shared drives, docs and threads, so finding out something simple meant searching for it yourself.</p></div>
@@ -394,15 +368,11 @@
         <div><div class="k">Example 04</div><h3 class="voice">“I say it once, <em>and it’s done.</em>”</h3><p class="what">The agent turns a plain-language request into an assigned ClickUp task with a due date and tags.</p></div>
         <div class="client">Immigration law firm</div>
       </div>
-      <div class="chat scrollframe" tabindex="0">
-        <div class="q">Can you add a task for <span class="redact" aria-label="name hidden">Xxxxxxx</span> to update the LawPay SOP and the default account in LawPay to our new IOLTA account? Make it due tomorrow and tag it as this week's priority.</div>
-        <div class="reply">
-          <div class="who"><span class="av"></span>Chief of Staff agent<span class="used">Used ClickUp: Create Task &rsaquo;</span></div>
-          <div class="a">
-          <p class="lead">Done: <b class="doclink">Update LawPay SOP and default account to new IOLTA</b>, assigned to <span class="redact" aria-label="name hidden">Xxxxxxx</span>, due tomorrow, tagged "this week priority."</p>
-          </div>
+      <div class="shots">
+        <div class="scrollframe" tabindex="0">
+          <a class="zoom" href="images/cos-create-task.jpg" target="_blank" rel="noopener" aria-label="Open full size: Chat: a spoken request becomes an assigned ClickUp task with a due date and tag"><img class="shot" src="images/cos-create-task.jpg" alt="Chat: a spoken request becomes an assigned ClickUp task with a due date and tag" width="1600" height="423" loading="lazy"></a>
         </div>
-        <div class="brief-note">Names and identifying details hidden</div>
+        <div class="brief-note">Client and team names hidden</div>
       </div>
       <div class="steps">
         <div class="step"><span class="n">i.</span><b>The problem</b><p>Turning a passing thought into a proper task meant opening ClickUp and filling in every field by hand.</p></div>
@@ -442,6 +412,40 @@
         <div class="step"><span class="n">i.</span><b>The problem</b><p>Everyday questions and delicate dashboard changes landed in the same place, and the risky work needed clear guardrails.</p></div>
         <div class="step"><span class="n">ii.</span><b>What I built</b><p>A Chief of Staff agent that handles routine work itself and hands dashboard work to its own specialist agent, with hard lines on keys and releases.</p></div>
         <div class="step res"><span class="n">iii.</span><b>The result</b><div class="fig">6</div><p class="fig-l">tools connected, with hard rules before anything goes live</p></div>
+      </div>
+    </article>
+    <article class="case">
+      <div class="case-head">
+        <div><div class="k">Example 06</div><h3 class="voice">“Explain it to me in plain English, <em>with what it means for us.</em>”</h3><p class="what">Ask about anything that came up on a call, and the agent explains it with the context from your own cases.</p></div>
+        <div class="client">Immigration law firm</div>
+      </div>
+      <div class="shots">
+        <div class="scrollframe" tabindex="0">
+          <a class="zoom" href="images/cos-explain.jpg" target="_blank" rel="noopener" aria-label="Open full size: Chat: the agent explains the admit-until deadline in plain language and ties it to a recent case and a process gap"><img class="shot" src="images/cos-explain.jpg" alt="Chat: the agent explains the admit-until deadline in plain language and ties it to a recent case and a process gap" width="1600" height="1078" loading="lazy"></a>
+        </div>
+        <div class="brief-note">Client and team names hidden</div>
+      </div>
+      <div class="steps">
+        <div class="step"><span class="n">i.</span><b>The problem</b><p>Legal and process terms came up on calls with no time to look them up or ask around.</p></div>
+        <div class="step"><span class="n">ii.</span><b>What I built</b><p>The agent pulls context from cases, Slack and call notes and explains the term, the stakes and the process gap behind it.</p></div>
+        <div class="step res"><span class="n">iii.</span><b>The result</b><div class="fig">~20 min</div><p class="fig-l">saved looking things up and asking around</p></div>
+      </div>
+    </article>
+    <article class="case">
+      <div class="case-head">
+        <div><div class="k">Example 07</div><h3 class="voice">“When something goes wrong, <em>I want to know why.</em>”</h3><p class="what">The agent traces a mistake through emails, Slack and tasks, and names the pattern behind it.</p></div>
+        <div class="client">Immigration law firm</div>
+      </div>
+      <div class="shots">
+        <div class="scrollframe" tabindex="0">
+          <a class="zoom" href="images/cos-what-went-wrong.jpg" target="_blank" rel="noopener" aria-label="Open full size: Chat: the agent traces a wrong consulate in a client letter, how long it went unnoticed, and the recurring pattern behind it"><img class="shot" src="images/cos-what-went-wrong.jpg" alt="Chat: the agent traces a wrong consulate in a client letter, how long it went unnoticed, and the recurring pattern behind it" width="1600" height="781" loading="lazy"></a>
+        </div>
+        <div class="brief-note">Client and team names hidden</div>
+      </div>
+      <div class="steps">
+        <div class="step"><span class="n">i.</span><b>The problem</b><p>Mistakes surfaced late and in pieces, so nobody saw the pattern repeating across clients.</p></div>
+        <div class="step"><span class="n">ii.</span><b>What I built</b><p>The agent reconstructs what happened from emails, Slack and tasks, credits what went right, and links it to similar past issues.</p></div>
+        <div class="step res"><span class="n">iii.</span><b>The result</b><div class="fig">~1 hr</div><p class="fig-l">of digging saved on every issue</p></div>
       </div>
     </article>
       </div>
