@@ -465,7 +465,7 @@
     <h2 class="build-title rv">The recurring work, <em>done on schedule.</em></h2>
     <div class="slider rv">
       <div class="slider-bar">
-        <div class="slider-tabs" role="tablist"><button class="slider-tab on" type="button" role="tab" aria-selected="true">Daily report</button><button class="slider-tab" type="button" role="tab" aria-selected="false">Morning briefing</button><button class="slider-tab" type="button" role="tab" aria-selected="false">Stagnation watch</button><button class="slider-tab" type="button" role="tab" aria-selected="false">Weekly status</button><button class="slider-tab" type="button" role="tab" aria-selected="false">ClickUp rules</button><button class="slider-tab" type="button" role="tab" aria-selected="false">Make.com</button><button class="slider-tab" type="button" role="tab" aria-selected="false">Deal memo emails</button><button class="slider-tab" type="button" role="tab" aria-selected="false">Webinar follow-up</button><button class="slider-tab" type="button" role="tab" aria-selected="false">Checkout drop-off</button></div>
+        <div class="slider-tabs" role="tablist"><button class="slider-tab on" type="button" role="tab" aria-selected="true">Daily report</button><button class="slider-tab" type="button" role="tab" aria-selected="false">Morning briefing</button><button class="slider-tab" type="button" role="tab" aria-selected="false">Stagnation watch</button><button class="slider-tab" type="button" role="tab" aria-selected="false">Weekly status</button><button class="slider-tab" type="button" role="tab" aria-selected="false">ClickUp rules</button><button class="slider-tab" type="button" role="tab" aria-selected="false">Make.com</button><button class="slider-tab" type="button" role="tab" aria-selected="false">Deal memo emails</button><button class="slider-tab" type="button" role="tab" aria-selected="false">Webinar follow-up</button><button class="slider-tab" type="button" role="tab" aria-selected="false">Comment to email</button></div>
       </div>
       <div class="track-wrap">
         <button class="slider-btn side prev" type="button" aria-label="Previous example"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
@@ -630,35 +630,19 @@
     </article>
     <article class="case">
       <div class="case-head">
-        <div><div class="k">Example 09</div><h3 class="voice">“If someone gets to checkout and leaves, <em>I want them to hear from us.</em>”</h3><p class="what">Checkout drop-off tracking that tags people in Kit by the offer they were looking at, so they get follow-up emails about that offer.</p></div>
+        <div><div class="k">Example 09</div><h3 class="voice">“When someone comments on a post, <em>I want them on my email list by the end of the chat.</em>”</h3><p class="what">A ManyChat flow that turns a Facebook or Instagram comment into a DM conversation, collects the person’s email and first name, and adds them to a Kit form for nurturing.</p></div>
         <div class="client">Membership business</div>
       </div>
-      <div class="flow">
-        <div class="flow-top">
-          <div class="task-name"><svg class="ico" viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h6"/></svg>Checkout drop-off follow-up</div>
-          <div class="task-src">Runs in <span>Google Tag Manager</span><span>Zapier</span><span>Kit</span></div>
+      <div class="shots">
+        <div class="scrollframe" tabindex="0">
+          <a class="zoom" href="images/manychat-comment-to-kit.jpg" target="_blank" rel="noopener" aria-label="Open full size: ManyChat flow: a post comment triggers a DM offering a free mini-course, asks for email and first name, follows up after a 3-hour delay if there is no reply, and adds the contact to a Kit form"><img class="shot" src="images/manychat-comment-to-kit.jpg" alt="ManyChat flow: a post comment triggers a DM offering a free mini-course, asks for email and first name, follows up after a 3-hour delay if there is no reply, and adds the contact to a Kit form" width="1513" height="760" loading="lazy"></a>
         </div>
-        <div class="fn"><span class="t">Trigger</span><div class="d">A visitor opens a checkout page and Google Tag Manager sends the event</div></div>
-        <div class="fl"></div>
-        <div class="fn q"><span class="t">Zapier</span><div class="d">Which offer were they checking out?</div></div>
-        <div class="fb" style="--n:3">
-          <div><b>Monthly membership</b><span>Tagged in Kit for that offer</span><i class="tag">Follow-up emails</i></div>
-          <div><b>Annual membership</b><span>Tagged in Kit for that offer</span><i class="tag">Follow-up emails</i></div>
-          <div><b>Course or payment plan</b><span>Tagged in Kit for that offer</span><i class="tag">Follow-up emails</i></div>
-        </div>
-        <div class="frules">
-          <div class="task-label">How it is kept tidy</div>
-          <ul>
-            <li><b>One path per offer:</b> each offer has its own Zap path and tag, so nobody gets emails about the wrong product.</li>
-            <li><b>New offer:</b> duplicate an existing path, rename it and map the new checkout tag. The SOP walks through it.</li>
-            <li><b>Waitlists too:</b> when someone joins a waitlist tag in Kit, Zapier emails the team.</li>
-          </ul>
-        </div>
+        <div class="brief-note">Names, dates and links hidden · click to open full size</div>
       </div>
       <div class="steps">
-        <div class="step"><span class="n">i.</span><b>The problem</b><p>People reached checkout and left, and nobody knew who they were or which offer they had been looking at.</p></div>
-        <div class="step"><span class="n">ii.</span><b>What I built</b><p>Google Tag Manager events on each checkout page feed a Zapier flow that splits by offer and tags the person in Kit, which triggers follow-up emails for that offer. Documented in an SOP so the team can add new offers.</p></div>
-        <div class="step res"><span class="n">iii.</span><b>The result</b><div class="fig">1</div><p class="fig-l">tagged follow-up path for every offer, so drop-offs get the right email</p></div>
+        <div class="step"><span class="n">i.</span><b>The problem</b><p>People commented on posts asking for the free course, and someone had to reply to each one by hand and copy their email into the email platform.</p></div>
+        <div class="step"><span class="n">ii.</span><b>What I built</b><p>A ManyChat flow: a comment triggers a DM with the course link, the flow asks for their email and first name, chases non-replies after 3 hours, and sends every contact into a Kit form so the nurture emails start on their own.</p></div>
+        <div class="step res"><span class="n">iii.</span><b>The result</b><div class="fig">0</div><p class="fig-l">comments answered or emails copied by hand</p></div>
       </div>
     </article>
       </div>
