@@ -603,3 +603,22 @@ footer .disclaimer{opacity:1;color:var(--paper-dim)}
 .frules li::before{content:'';position:absolute;left:2px;top:.68em;width:6px;height:6px;border-radius:50%;background:var(--acc)}
 .frules b{color:var(--paper);font-weight:500}
 @media(max-width:720px){.fb{grid-template-columns:repeat(2,minmax(0,1fr))}.fb::before,.fb>div::before{display:none}.fb{padding-top:14px}}
+
+/* calmer colour: section accent only on section header, tabs, dots, example label and result figure */
+.build::after{opacity:.45}
+.shots,.brief,.chat,.task,.setup,.flow,.mock-wrap,.docwrap{background:var(--ink-3)}
+.case-head h3 em{color:var(--paper)}
+.step .n{color:var(--paper-dim);opacity:.45}
+.step.res{background:rgba(255,255,255,.025);border-top-color:var(--line-2)}
+.step.res b{color:var(--paper-dim)}
+.slider-btn.side{color:var(--ink);background:var(--paper);box-shadow:0 0 0 6px rgba(8,8,10,.75),0 12px 30px rgba(0,0,0,.5)}
+.slider-btn.side:hover{background:var(--acc);color:var(--ink)}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(4px)}}
+.slider-dots .dotnav{background:var(--paper);box-shadow:none}
+.fn .t,.fb .tag{color:var(--paper-dim);border-color:var(--line-2)}
+.fn.q{border-color:var(--line-2);background:var(--ink-2)}
+.fl,.fb::before,.fb>div::before{background:var(--line-2)}
+.frules li::before{background:var(--paper-dim)}
+.sched,.bi .tag{color:var(--paper-dim);background:transparent;border-color:var(--line-2)}
+.who,.brief-head,.su-k{color:var(--paper-dim)}
+.brief-head .dot{box-shadow:none}
